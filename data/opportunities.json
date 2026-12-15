@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T01:57:57.090893+00:00",
-  "count": 7,
+  "updated": "2026-12-15T07:43:33.660497+00:00",
+  "count": 6,
   "sources": [
     {
       "agency": "City of Salem",
@@ -13,24 +13,12 @@
       "agency": "Town of Christiansburg",
       "place": "Christiansburg",
       "source": "https://www.christiansburg.org/bids.aspx",
-      "count": 1,
-      "status": "ok"
+      "count": 0,
+      "status": "error",
+      "error": "The read operation timed out"
     }
   ],
   "opportunities": [
-    {
-      "kind": "opportunity",
-      "place": "Christiansburg",
-      "agency": "Town of Christiansburg",
-      "title": "Public Notice: Surplus Brick Dust Available for Sale",
-      "solicitation": "",
-      "category": "Bid / RFP Opportunities",
-      "status": "Open",
-      "published": "1/1/2021 12:00 AM",
-      "closing": "Open Until Contracted",
-      "desc": "The Town of Christiansburg will make surplus brick dust available for sale to the general public at $50.00 for a 2-yard bucket (approximately 2 tons) at the Town Public Works complex at 300 Scattergood Drive, N.W., Christiansburg, VA 24073. The Town will load the surplus in 2-yard increments Monday through Friday, excluding Town holidays 8:30 a.m. until 4 p.m. with 48-hour notice. Contact April Overby at (540) 382-1151 x 6005 to schedule loading. There is no scale system on-site and the Town...",
-      "source": "https://www.christiansburg.org/bids.aspx?bidID=104"
-    },
     {
       "kind": "opportunity",
       "place": "Salem",
